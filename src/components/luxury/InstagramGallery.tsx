@@ -32,7 +32,7 @@ export const InstagramGallery: React.FC = () => {
     },
     {
       id: "p4",
-      image: "https://images.unsplash.com/photo-1607990283143-e81e7a2c93ab?w=500&auto=format&fit=crop&q=80",
+      image: "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=500&auto=format&fit=crop&q=80",
       likes: "1.5K",
       comments: "63"
     },
